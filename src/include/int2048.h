@@ -14,12 +14,15 @@
 #include <cstring>
 #include <iostream>
 #include <vector>
+#include <string>
 
 // Do not use "using namespace std;"
 
 namespace sjtu {
 class int2048 {
-  // todo
+  // Internal representation: base 1e9, little-endian
+  std::vector<int> _d; // digits
+  int _sign;           // 0 zero, +1 positive, -1 negative
 public:
   // Constructors
   int2048();
